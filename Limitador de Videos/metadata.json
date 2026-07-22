@@ -1,0 +1,6 @@
+{
+  "name": "Limitador de Audio para Videos",
+  "description": "Aplicación profesional para limitar el audio de tus videos en tiempo real sin perder calidad visual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
